@@ -1,0 +1,162 @@
+{
+  "metrics": {
+    "fast_clean": {
+      "peak_deg": 27.320768838800234,
+      "rms_deg": 5.130144864279759,
+      "tail_mean_deg": -1.116918705289926e-13,
+      "tail_rms_deg": 1.1171812085536081e-13,
+      "enter_stay_1deg_s": 3.97,
+      "saturation_pct": 0.0,
+      "current_rms_A": 0.4866786181670087,
+      "pulse_count": 0,
+      "impacts": 0
+    },
+    "fast_perturbation": {
+      "peak_deg": 75.57293712254501,
+      "rms_deg": 16.368820022596005,
+      "tail_mean_deg": -3.3711937159213377,
+      "tail_rms_deg": 8.833903825027871,
+      "enter_stay_1deg_s": null,
+      "saturation_pct": 3.632122625791403,
+      "current_rms_A": 0.5394858178119127,
+      "pulse_count": 22,
+      "impacts": 1
+    },
+    "fast_noise": {
+      "peak_deg": 27.30267776009642,
+      "rms_deg": 5.130918467015372,
+      "tail_mean_deg": -0.005258505537313788,
+      "tail_rms_deg": 0.07306827417002028,
+      "enter_stay_1deg_s": 3.91,
+      "saturation_pct": 0.13328890369876709,
+      "current_rms_A": 0.5087228623854821,
+      "pulse_count": 0,
+      "impacts": 0
+    },
+    "fast_angle60": {
+      "peak_deg": 60.000000000000135,
+      "rms_deg": 9.269338898746593,
+      "tail_mean_deg": -1.1180984455865617e-13,
+      "tail_rms_deg": 1.1183427285825425e-13,
+      "enter_stay_1deg_s": 4.79,
+      "saturation_pct": 1.0329890036654448,
+      "current_rms_A": 0.4843700767390095,
+      "pulse_count": 0,
+      "impacts": 0
+    },
+    "low_overshoot_clean": {
+      "peak_deg": 35.442028629148695,
+      "rms_deg": 8.442954674381372,
+      "tail_mean_deg": -2.092170890182629e-10,
+      "tail_rms_deg": 3.7378390911540827e-10,
+      "enter_stay_1deg_s": 6.52,
+      "saturation_pct": 0.0,
+      "current_rms_A": 0.48431121128255833,
+      "pulse_count": 0,
+      "impacts": 0
+    },
+    "low_overshoot_perturbation": {
+      "peak_deg": 75.25622123293773,
+      "rms_deg": 18.83896850300742,
+      "tail_mean_deg": -4.777959691347949,
+      "tail_rms_deg": 10.78550365918655,
+      "enter_stay_1deg_s": null,
+      "saturation_pct": 2.3992002665778074,
+      "current_rms_A": 0.5274646737661246,
+      "pulse_count": 22,
+      "impacts": 1
+    },
+    "low_overshoot_noise": {
+      "peak_deg": 35.540801980895715,
+      "rms_deg": 8.44368376034217,
+      "tail_mean_deg": -0.005135757356250259,
+      "tail_rms_deg": 0.06970931216560085,
+      "enter_stay_1deg_s": 6.56,
+      "saturation_pct": 0.13328890369876709,
+      "current_rms_A": 0.5068064217884742,
+      "pulse_count": 0,
+      "impacts": 0
+    },
+    "low_overshoot_angle60": {
+      "peak_deg": 60.000000000000135,
+      "rms_deg": 11.685682182235922,
+      "tail_mean_deg": -5.51643446426935e-10,
+      "tail_rms_deg": 9.393493702093093e-10,
+      "enter_stay_1deg_s": 7.36,
+      "saturation_pct": 0.7997334221926025,
+      "current_rms_A": 0.481184147022664,
+      "pulse_count": 0,
+      "impacts": 0
+    },
+    "balanced_clean": {
+      "peak_deg": 34.485094714029316,
+      "rms_deg": 8.004592344345793,
+      "tail_mean_deg": -4.5738127885536705e-11,
+      "tail_rms_deg": 8.383439605185896e-11,
+      "enter_stay_1deg_s": 6.17,
+      "saturation_pct": 0.0,
+      "current_rms_A": 0.48469256504728725,
+      "pulse_count": 0,
+      "impacts": 0
+    },
+    "balanced_perturbation": {
+      "peak_deg": 75.26695912662088,
+      "rms_deg": 18.47559346421759,
+      "tail_mean_deg": -4.599127186178058,
+      "tail_rms_deg": 10.55128481701107,
+      "enter_stay_1deg_s": null,
+      "saturation_pct": 2.5658113962012665,
+      "current_rms_A": 0.5289788474969188,
+      "pulse_count": 22,
+      "impacts": 1
+    },
+    "balanced_noise": {
+      "peak_deg": 34.58308523557938,
+      "rms_deg": 8.005294231797844,
+      "tail_mean_deg": -0.005144434270802886,
+      "tail_rms_deg": 0.07003301959241474,
+      "enter_stay_1deg_s": 6.25,
+      "saturation_pct": 0.13328890369876709,
+      "current_rms_A": 0.5071476499747569,
+      "pulse_count": 0,
+      "impacts": 0
+    },
+    "balanced_angle60": {
+      "peak_deg": 60.000000000000135,
+      "rms_deg": 11.339332315088358,
+      "tail_mean_deg": -1.2738577849184743e-10,
+      "tail_rms_deg": 2.2305001188408046e-10,
+      "enter_stay_1deg_s": 7.01,
+      "saturation_pct": 0.8330556481172943,
+      "current_rms_A": 0.48165019263283554,
+      "pulse_count": 0,
+      "impacts": 0
+    },
+    "hardware_model": {
+      "peak_deg": 5.000000000000002,
+      "rms_deg": 0.7299738502081797,
+      "tail_mean_deg": -1.1120032048496054e-05,
+      "tail_rms_deg": 1.3436914757505593e-05,
+      "enter_stay_1deg_s": 3.0,
+      "saturation_pct": 0.0,
+      "current_rms_A": 0.36252393412457745,
+      "pulse_count": 0,
+      "impacts": 0
+    }
+  },
+  "max_replay_difference": {
+    "fast_clean": 5.10702591327572e-15,
+    "fast_perturbation": 8.08242361927114e-14,
+    "fast_noise": 5.329070518200751e-15,
+    "fast_angle60": 2.042810365310288e-14,
+    "low_overshoot_clean": 4.884981308350689e-15,
+    "low_overshoot_perturbation": 6.661338147750939e-14,
+    "low_overshoot_noise": 5.551115123125783e-15,
+    "low_overshoot_angle60": 1.354472090042691e-14,
+    "balanced_clean": 5.995204332975845e-15,
+    "balanced_perturbation": 5.417888360170764e-14,
+    "balanced_noise": 6.439293542825908e-15,
+    "balanced_angle60": 1.4210854715202004e-14,
+    "hardware_model": 5.551115123125783e-16
+  }
+}

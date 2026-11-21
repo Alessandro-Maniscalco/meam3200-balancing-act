@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+*.asv
+/hardware/logs/
+/simulation/PIDController_test.p
+/simulation/PIDController_sol.p
