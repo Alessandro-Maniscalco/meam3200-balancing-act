@@ -33,8 +33,8 @@ assert(all(abs(result.stay_within_1deg_s - .70) < 1e-9));
 assert(numel(dir(fullfile(folder, '*.png'))) == 4);
 second = plot_runs(folder);
 assert(height(second) == 4, 'Summary CSV was counted as a run.');
-mustReject(@() BEAM_BALANCE("no-port", gains=[31 0 0]), "Gain exceeds");
-mustReject(@() BEAM_BALANCE("no-port", maxPulse=1200), "Baseline and maximum");
+mustReject(@() BEAM_BALANCE_bench("no-port", gains=[31 0 0]), "Gain exceeds");
+mustReject(@() BEAM_BALANCE_bench("no-port", maxPulse=1200), "Baseline and maximum");
 fprintf('PASS: Three distinct completed trials, one interrupted trial, plots, summary, and bench limits.\n');
 end
 

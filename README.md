@@ -11,6 +11,9 @@ Goal: Reproduce the PID simulations and record Team 4’s bench trials.
 | Record and review lab trials | In `hardware`, run `run_bench` and then `plot_runs` after shutdown. Actual logs stay in local `hardware/logs`. |
 | Videos | [Simulation replay](media/01_simulation_replay.mp4) and [bench walkthrough](media/02_bench_walkthrough.mp4) |
 
+
+[Original course bench script](hardware/BEAM_BALANCE.m) is restored as supplied at the pinned course revision. It selects COM4 and proceeds from calibration to motor output. Use it with the TA present. `run_bench` uses the separate `BEAM_BALANCE_bench.m` and offers USB-only calibration.
+
 ## Course requirements
 
 Complete Task 1 before attending the lab. Task 2 needs an initial hardware trial and two tuned gain sets, with measured plots and a comparison to simulation. Bring the Task 1 report and collect the data described in the handoff. The official PDF is attached to the course assignment. [Canvas assignment and PDF](https://canvas.upenn.edu/courses/1950488/assignments/15079746) · [Lab signup](https://forms.gle/x3HedJMoYkcnrBLu8) · [Pinned course code](https://github.com/penn-figueroa-lab/meam3200-project/tree/95e065bf4047d0f12dfd9ecb45c791eac2a19ab8)
