@@ -5,6 +5,7 @@ classdef PIDController
     %   pid = PIDController(1.0, 0.1, 0.05);
     %   [u, pid] = pid.computeControl(error, dt);
     %
+    % Students: Complete the sections marked with "TODO".
 
     properties
         % PID gains
@@ -51,10 +52,10 @@ classdef PIDController
             %   u     - control effort
             %   obj   - updated PID object
 
-            % Trapezoidal integration.
+            % === TODO: Implement the integral term ===
             obj.integral = obj.integral + (obj.previousError + error) * dt / 2;
 
-            % Backward difference after the first sample.
+            % === TODO: Implement the derivative term ===
             if ~obj.startFlag
                 derivative = 0;
                 obj.startFlag = true;
@@ -62,6 +63,7 @@ classdef PIDController
                 derivative = (error - obj.previousError) / dt;
             end
 
+            % === TODO: Implement the PID control law ===
             u = obj.Kp * error + obj.Ki * obj.integral + obj.Kd * derivative;
 
             % Store current error

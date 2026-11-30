@@ -10,7 +10,7 @@ enable_animation    = true; % live animation
 target_theta = deg2rad(0);  % target [rad]
 
 %% ================== SYSTEM PARAMETERS ==================
-global I_total lever2motor b_bearing K g m_motor lever2imuss m_imuss L
+global I_total lever2motor b_bearing K_T K_tau g m_motor lever2imuss m_imuss K L
 
 % Gravity
 g = 9.81492;  % [m/s^2]
@@ -55,13 +55,11 @@ state = [0; 0];
 
 %% ================== PID PARAMETERS ==================
 % Initial parameters
-gainTable = readtable(fullfile(fileparts(mfilename('fullpath')),'results','pid_gains.csv'));
-gainRow = 3; % 1 fast, 2 low overshoot, 3 balanced
-Kp = gainTable.Kp(gainRow); Ki = gainTable.Ki(gainRow); Kd = gainTable.Kd(gainRow);
+Kp = 0.570577901581054; Ki = 0.325038772829659; Kd = 0.250400236053725;
 
 pid = PIDController(Kp, Ki, Kd);
 linearized_tf = linearizedTF();
-% pid.runTuner(linearized_tf); % Open PID Tuner with the actual beam plant
+% pid.runTuner(linearized_tf); % Open the tuner on the beam plant when needed.
 
 
 %% ================== SHAPES FOR ANIMATION ==================
@@ -97,8 +95,6 @@ log_data = zeros(steps,5); % [t, u, theta, theta_dot, perturb_flag]
 perturb_timer = 0;      % steps remaining
 perturb_strength = 0;   % current perturbation magnitude
 perturb_flag = 0;       % current perturbation activation
-
-rng(3200,'twister');
 
 %% ================== SIMULATION LOOP ==================
 for k = 1:steps
@@ -169,7 +165,7 @@ end
 
 %% ================== PLOT TIME-SERIES ==================
 figure('Color','w');
-subplot(3,1,1); plot(log_data(:,1), log_data(:,3)*180/pi); hold on; yline(rad2deg(target_theta),'--'); ylabel('\theta [deg]'); grid on; title('Lever Angle');
+subplot(3,1,1); plot(log_data(:,1), log_data(:,3)*180/pi); ylabel('\theta [deg]'); grid on; title('Lever Angle');
 subplot(3,1,2); plot(log_data(:,1), log_data(:,4)); ylabel('\theta dot [rad/s]'); grid on; title('Angular Velocity');
 subplot(3,1,3); plot(log_data(:,1), log_data(:,2)); hold on;
 area(log_data(:,1), log_data(:,5)*max(log_data(:,2)),'FaceColor','r','FaceAlpha',0.1,'EdgeColor','none');

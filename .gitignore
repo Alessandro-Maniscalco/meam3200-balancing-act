@@ -4,3 +4,4 @@ __pycache__/
 /hardware/logs/
 /simulation/PIDController_test.p
 /simulation/PIDController_sol.p
+balancing_run_log.xlsx
